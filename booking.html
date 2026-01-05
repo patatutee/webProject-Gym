@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - NTCian's Fitness Gym</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Left Column: Video + Button -->
+        <div class="video-section">
+            <div class="video-container">
+                <iframe class="portrait-video"
+                        src="https://www.youtube.com/embed/FeR-4_Opt-g?si=zSDtn-uF3isSaLrb"
+                        title="YouTube video player"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                </iframe>
+            </div>
+            <a href="index.html" class="back-button">Back to Home</a>
+        </div>
+
+        <!-- Right Column: Form -->
+        <div class="booking-section">
+            <h1>Book Your Appointment at NTCian's Fitness Gym</h1>
+            <form action="#" method="post" class="booking-form">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="date">Preferred Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Preferred Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <button type="submit" class="submit-button">Book Now</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
